@@ -1,6 +1,6 @@
 ## Welcome to the DiscordChat wiki!
 ### Articles:
-* Setup instructions.
+* [Setup Instructions.](https://github.com/DesolateIntention/DiscordChat/wiki/Setup-instructions.)
 * Information.
 * Configuration.
 
